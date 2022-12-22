@@ -4,3 +4,6 @@
 
 [API](https://github.com/fpmi-hci/proekt12a-bulakhrutkevich/wiki/API)
 
+[Блок-схемы](https://github.com/fpmi-hci/proekt12a-bulakhrutkevich/wiki/Блок-схемы)
+
+
